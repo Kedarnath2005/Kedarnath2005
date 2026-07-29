@@ -61,14 +61,6 @@ A full-stack web application for managing hostel admissions, room allocation, an
 
 ---
 
-## 📊 GitHub Stats
-
-![Kedarnath's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kedarnath2005&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kedarnath2005&layout=compact)
-
----
-
 ## 🎯 Current Goals
 
 - ✅ Solve 300+ LeetCode Problems
